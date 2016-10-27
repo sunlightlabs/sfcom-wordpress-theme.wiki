@@ -16,6 +16,8 @@ Be careful to not list too many secondary menu items, as *all* menu items appear
 
 [[img/header-nav-mobile.jpg]]
 
+***
+
 The other header piece is the list of social icons at the top of the page:
 
 [[img/header-nav-social.jpg]]
@@ -32,21 +34,31 @@ The footer is broken up into many small editable pieces.
 
 The signup ribbon is a Widget area named `Footer Widget Signup`.
 
+***
+
 [[img/footer-blurb.jpg]]
 
 The privacy text is a Widget area named `Footer Widget Blurb`.
+
+***
 
 [[img/footer-contact.jpg]]
 
 The contact text is a Widget area named `Footer Widget Contact Info`.
 
+***
+
 [[img/footer-nav-main.jpg]]
 
 The short navigation list underneath that is a Menu named `Footer Nav` which appears in the `Footer Menu` location.
 
+***
+
 [[img/footer-nav-social.jpg]]
 
 Underneath that, the longer social icons list is named `Footer Social Nav` and appears in the `Footer Social` location.  You'll need to use custom classes here as you did for the Header Social menu.
+
+***
 
 [[img/footer-nav-extra.jpg]]
 
