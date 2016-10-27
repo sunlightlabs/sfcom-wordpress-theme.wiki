@@ -1,7 +1,9 @@
 This wiki describes how to edit and maintain the Sunlight Foundation WordPress website.
 
-* Editing content
-  * Home page
-  * Staff page
-* Header content
-* Footer content
+* [Editing content](Editing-Content)
+  * [Home page](Editing-Content#user-content-home-page)
+  * [Staff page](Editing-Content#user-content-staff-page)
+* [Editing page templates](Templates)
+  * [Header content](Templates#user-content-header-content)
+  * [Footer content](Templates#user-content-header-content)
+  * [Sidebar content](Templates#user-content-header-content)
