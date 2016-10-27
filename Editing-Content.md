@@ -67,3 +67,11 @@ Next, you'll want to give them a profile photo – these should have the normal
 Here's a mostly-filled out staff page:
 
 [[img/staff-detail.jpg]]
+
+# The Blog
+
+The posts on the blog work much like they previously did.  One big thing that has changed is that the image for each post in the list must be chosen as the Featured Image for the post – it will automatically be resized into a thumbnail of the correct size.
+
+The Spotlight box on the main blog page is populated with "sticky" posts. To make a post sticky, choose the "stick to front page" option under the Visibility box:
+
+[[img/sticky-post.jpg]]
